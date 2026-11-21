@@ -2,8 +2,9 @@
 
 Projeto prático de **Engenharia de Dados e Desenvolvimento Full-Stack**, desenvolvido integralmente para fins de estudo e consolidação de fundamentos — **escrito "na unha", linha a linha**, sem o uso de geradores automáticos de código ou bibliotecas prontas de manipulação de dados (como Pandas).
 
-- **Demo Online:** *(Adicione o link da Vercel após o deploy)*
-- **Documentação da API (Swagger):** *(Adicione o link do Render + `/docs` após o deploy)*
+- **Aplicação Online (Front-end Vercel):** https://etl-sales-pipeline.vercel.app/
+- **API REST (Back-end Render):** https://etl-sales-pipeline.onrender.com/
+- **Documentação Interativa (Swagger UI):** https://etl-sales-pipeline.onrender.com/docs
 
 ---
 
@@ -29,6 +30,19 @@ Em operações comerciais B2B, relatórios exportados de sistemas antigos ou pre
 
 O pipeline automatiza a higienização desses registros, calcula indicadores financeiros diretamente via consultas SQL e isola as linhas inválidas em um painel de auditoria rastreável.
 
+---
+
+## Demonstração Visual
+
+### 1. Estado Inicial (Antes da Execução do Pipeline)
+Interface conectada à API aguardando o disparo do fluxo ETL, com indicadores zerados e banco relacional vazio:
+
+<img width="1366" height="768" alt="dashboard-inicial png" src="https://github.com/user-attachments/assets/56339d4c-9504-4f20-9cc0-4d8de7d9aef1" />
+
+### 2. Pós-Processamento (KPIs, Dados Higienizados e Auditoria)
+Resultado exibido após o acionamento da rota `POST /executar-etl`: indicadores financeiros calculados via SQL, registros padronizados na tabela e isolamento dos 3 registros corrompidos no painel de auditoria:
+
+<img width="1366" height="969" alt="dashboard-processado png" src="https://github.com/user-attachments/assets/2bbbd5e1-79c4-494a-9155-7082268eb1f9" />
 ---
 
 ## Arquitetura e Fluxo de Dados
