@@ -1,0 +1,10 @@
+id_venda,data,cliente,produto,quantidade,preco_unitario
+101,2026-11-10,  techsolutions ltda ,Monitor Ultrawide 29",2,"R$ 1.250,00"
+102,2026-11-10,COMERCIO CENTRAL S/A,  teclado mecanico rgb ,5,"R$ 320,90"
+103,2026-11-11,escritorio alfa,Cadeira Ergonomica Pro,3,890.00
+104,2026-11-11,Clinica Vida,Mouse Sem Fio,4,valor_invalido
+105,2026-11-12,  grupo horizonte  ,Notebook Corporativo i7,1,"R$ 4.150,00"
+106,2026-11-12,Studio Criativo,Headset USB,0,"R$ 180,00"
+107,2026-11-13,logistica express,  leitor de codigo de barras ,3,"R$ 245,50"
+108,2026-11-13,,Webcam Full HD,2,"R$ 210,00"
+109,2026-11-14,Rede Supermercados,Roteador Dual Band,6,"R$ 195,00"
